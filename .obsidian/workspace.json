@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "0a345c38acd38dec",
+    "type": "split",
+    "children": [
+      {
+        "id": "9befb985985791fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99bc63a15424cfd7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TEST_REPORT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TEST_REPORT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2f7e81f9842bbd3b",
+    "type": "split",
+    "children": [
+      {
+        "id": "49e0e8b995b23e93",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a42d7023a5d34a42",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "de3b957b65445a63",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9774a626d64175d4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a25ec0cee3375cb7",
+    "type": "split",
+    "children": [
+      {
+        "id": "e33e866b6bf7b125",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7c55e14c7e67b48",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "vault/In_Progress/EMAIL_19cfbc9860381604_Hello.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for EMAIL_19cfbc9860381604_Hello"
+            }
+          },
+          {
+            "id": "d04fa1b35fde879e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "vault/In_Progress/EMAIL_19cfbc9860381604_Hello.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from EMAIL_19cfbc9860381604_Hello"
+            }
+          },
+          {
+            "id": "ff8783d0a3a97f2c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "305dd5a3bb7df4f9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "154889a48554664f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "vault/In_Progress/EMAIL_19cfbc9860381604_Hello.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of EMAIL_19cfbc9860381604_Hello"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "99bc63a15424cfd7",
+  "lastOpenFiles": [
+    "READY_FOR_SUBMISSION.md",
+    "SUBMISSION_CHECKLIST.md",
+    "DEMO_VIDEO_SCRIPT.md",
+    "SECURITY.md",
+    "LINKEDIN_WORKING.md",
+    "LINKEDIN_QUICKSTART.md",
+    "GOLD_TIER_DEMO.md",
+    "GOLD_TIER_COMPLETE.md",
+    "AGENTS.md",
+    "vault/Dashboard.md",
+    "vault/Plans/PLAN_EMAIL_19cfbc9860381604_Hello.md",
+    "vault/Inbox/hello.md",
+    "vault/In_Progress/EMAIL_19cfbc9860381604_Hello.md",
+    "vault/_Processing/hello_20260317_144754.md",
+    "vault/_Drafts/LinkedIn/DRAFT_20260317_180117.md",
+    "vault/_Drafts/LinkedIn/DRAFT_20260317_180032.md",
+    "src/vault/Logs/security_scan_20260320_112411.json",
+    "src/vault/Logs/security_scan_20260320_112411.md",
+    "src/vault/Logs/2026-03-20.json",
+    "src/vault/In_Progress/ralph/TASK_20260320_112350.md",
+    "src/vault/In_Progress/ralph",
+    "src/vault/In_Progress",
+    "src/vault/Briefings/Briefing_2026-03-20.md",
+    "src/vault/Briefings",
+    "src/utils/__pycache__/retry_handler.cpython-311.pyc",
+    "src/orchestration/__pycache__/ralph_wiggum.cpython-311.pyc",
+    "src/orchestration/__pycache__/ceo_briefing.cpython-311.pyc",
+    "src/orchestration/__pycache__",
+    "src/mcp_servers/__pycache__/odoo_mcp.cpython-311.pyc",
+    "docs/GOLD_TIER.md",
+    "Personal AI Employee Hackathon 0_ Building Autonomous FTEs in 2026.md",
+    "PROGRESS.md",
+    "src/vault/Logs/linkedin_error_no_post_button_20260318_215525.png",
+    "src/vault/Logs/linkedin_error_exception_20260318_215306.png",
+    "Untitled.canvas",
+    "docs/LINKEDIN_AUTOPOSTER.md",
+    "docs/LINKEDIN_AUTOPOST.md",
+    "docs/LINKEDIN_PLAYWRIGHT.md",
+    "docs/LINKEDIN_POSTING.md"
+  ]
+}

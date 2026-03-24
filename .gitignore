@@ -1,0 +1,172 @@
+# =============================================================================
+# .gitignore for Personal AI Employee
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Security - NEVER commit these
+# -----------------------------------------------------------------------------
+.env
+.env.local
+.env.production
+*.pem
+*.key
+credentials.json
+token.json
+.gmail_token.json
+.whatsapp_session/
+.whatsapp_session/**/*
+session_data/
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# -----------------------------------------------------------------------------
+# Obsidian Vault - Sensitive Data
+# -----------------------------------------------------------------------------
+# Logs contain action history - keep local
+vault/Logs/*.json
+vault/Logs/*.log
+
+# Accounting data may contain sensitive financial info
+vault/Accounting/*.md
+vault/Accounting/**/*
+
+# Pending approvals contain real business data
+vault/Pending_Approval/*.md
+vault/Approved/*.md
+vault/Rejected/*.md
+
+# In Progress files
+vault/In_Progress/**/*
+
+# Done folder (optional - comment out if you want to track history)
+vault/Done/**/*
+
+# Briefings may contain sensitive business metrics
+vault/Briefings/*.md
+
+# -----------------------------------------------------------------------------
+# MCP Server Secrets
+# -----------------------------------------------------------------------------
+src/mcp_servers/.secrets
+src/mcp_servers/credentials.json
+
+# -----------------------------------------------------------------------------
+# Test Files
+# -----------------------------------------------------------------------------
+tests/.pytest_cache/
+tests/coverage/
+tests/*.log
+
+# -----------------------------------------------------------------------------
+# Documentation Build
+# -----------------------------------------------------------------------------
+docs/_build/
+docs/site/
+
+# -----------------------------------------------------------------------------
+# PM2 Process Manager
+# -----------------------------------------------------------------------------
+.pm2/
+pm2.log
+
+# -----------------------------------------------------------------------------
+# Playwright
+# -----------------------------------------------------------------------------
+playwright-report/
+test-results/
+
+# -----------------------------------------------------------------------------
+# Temporary Files
+# -----------------------------------------------------------------------------
+*.tmp
+*.bak
+*.cache
+temp/
+tmp/
+
+# -----------------------------------------------------------------------------
+# OS Files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# Keep these folders but ignore contents
+# -----------------------------------------------------------------------------
+# Vault data (keep structure, ignore content)
+vault/Inbox/*
+vault/Needs_Action/*
+vault/Plans/*
+
+# -----------------------------------------------------------------------------
+# Exceptions - What TO Commit
+# -----------------------------------------------------------------------------
+# DO commit these vault templates
+!vault/Dashboard.md
+!vault/Company_Handbook.md
+!vault/Business_Goals.md
+!vault/Skills/
+
+# DO commit README and documentation
+!README.md
+!QWEN.md
+!AGENTS.md
+!docs/*.md
+
+# DO commit source code
+!src/**/*.py
+!scripts/**/*.py
+!tests/**/*.py
+
+# DO commit requirements
+!requirements/*.txt

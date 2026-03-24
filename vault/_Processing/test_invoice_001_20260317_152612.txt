@@ -1,0 +1,9 @@
+Invoice #TEST-001
+
+Client: Test Client Company
+Amount: $500.00
+Due Date: January 31, 2026
+
+Description: AI Employee Development Services
+
+Please process this invoice for payment.

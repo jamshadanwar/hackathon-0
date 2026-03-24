@@ -1,0 +1,31 @@
+# Core dependencies for Personal AI Employee
+# Install with: pip install -r requirements/base.txt
+
+# Environment variables management
+python-dotenv>=1.0.0
+
+# Path handling (Python 3.10+ compatibility)
+pathlib2>=2.3.7
+
+# Data validation and settings management
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# YAML parsing for SKILL.md files
+pyyaml>=6.0.1
+
+# HTTP client for API calls
+httpx>=0.25.0
+aiohttp>=3.9.0
+
+# Logging enhancements
+python-json-logger>=2.0.7
+
+# Type hints support
+typing-extensions>=4.8.0
+
+# Date/time handling
+python-dateutil>=2.8.2
+
+# Async support
+anyio>=4.0.0
