@@ -86,14 +86,6 @@ This is a **Personal AI Employee Hackathon 0** project from Panaversity. It tran
 **Test:** `test_gold_tier.bat`
 **Setup:** See `docs/GOLD_TIER.md`
 
-### Platinum Tier (Always-On Cloud + Local) - 🟡 Coming Soon
-- ⬜ All Gold features plus:
-- ⬜ Cloud VM deployment (24/7 operation)
-- ⬜ Work-Zone Specialization (Cloud vs Local)
-- ⬜ Multi-agent coordination via synced vault
-- ⬜ A2A (Agent-to-Agent) communication upgrade
-- ⬜ Social Media MCP (Facebook, Instagram, Twitter/X)
-
 ---
 
 ## 🏗️ Architecture
@@ -425,16 +417,6 @@ Once Claude is running in the vault directory:
 □ Implement Ralph Wiggum loop
 ```
 
-### Platinum Tier Checklist (60+ hours)
-
-```bash
-□ All Gold requirements
-□ Deploy to cloud VM (Oracle/AWS)
-□ Set up vault sync (Git/Syncthing)
-□ Configure work-zone specialization
-□ Implement multi-agent coordination
-```
-
 ---
 
 ## 📚 Documentation
@@ -472,32 +454,6 @@ This is a hackathon project. Contributions welcome!
 
 ---
 
-## 📅 Meeting Schedule
-
-**Weekly Research & Showcase Meeting**
-
-- **When:** Every Wednesday at 10:00 PM PKT
-- **First Meeting:** January 7th, 2026
-- **Zoom:** [Join Meeting](https://us06web.zoom.us/j/87188707642?pwd=a9XloCsinvn1JzICbPc2YGUvWTbOTr.1)
-  - Meeting ID: 871 8870 7642
-  - Passcode: 744832
-- **YouTube:** [Panaversity Channel](https://www.youtube.com/@panaversity)
-
----
-
-## 📝 Submission
-
-**Hackathon Submission Form:** https://forms.gle/JR9T1SJq5rmQyGkGA
-
-**Required:**
-- [ ] GitHub repository link
-- [ ] README.md with setup instructions
-- [ ] Demo video (5-10 minutes)
-- [ ] Security disclosure document
-- [ ] Tier declaration (Bronze/Silver/Gold/Platinum)
-
----
-
 ## ⚖️ License
 
 MIT License - See [LICENSE](LICENSE) file for details.
@@ -513,15 +469,5 @@ MIT License - See [LICENSE](LICENSE) file for details.
 
 ---
 
-## 📞 Support
-
-- **Issues:** Open a GitHub issue
-- **Discussions:** GitHub Discussions tab
-- **Wednesday Meetings:** Join the Zoom call
-- **Documentation:** Check `docs/` folder
-
----
-
 *Built with ❤️ for the Personal AI Employee Hackathon 0*  
-*Version: 0.1.0 (Bronze Tier)*  
 *Last Updated: 2026-03-17*
